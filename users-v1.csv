@@ -1,0 +1,21 @@
+name,email,age,country,role
+John Smith,john.smith@example.com,28,USA,Admin
+Emily Johnson,emily.johnson@example.com,24,UK,User
+Michael Brown,michael.brown@example.com,35,Canada,Manager
+Sophia Williams,sophia.williams@example.com,22,Australia,User
+David Miller,david.miller@example.com,41,Germany,Admin
+Olivia Davis,olivia.davis@example.com,29,France,Editor
+James Wilson,james.wilson@example.com,31,Japan,User
+Emma Taylor,emma.taylor@example.com,26,South Korea,Manager
+Robert Anderson,robert.anderson@example.com,38,Mongolia,User
+Isabella Thomas,isabella.thomas@example.com,21,Italy,Editor
+William Jackson,william.jackson@example.com,45,USA,Manager
+Mia White,mia.white@example.com,27,Spain,User
+Benjamin Harris,benjamin.harris@example.com,33,Netherlands,Admin
+Charlotte Martin,charlotte.martin@example.com,30,Sweden,Editor
+Lucas Thompson,lucas.thompson@example.com,19,Brazil,User
+Amelia Garcia,amelia.garcia@example.com,36,Mexico,Manager
+Henry Martinez,henry.martinez@example.com,42,Singapore,Admin
+Harper Robinson,harper.robinson@example.com,25,India,User
+Alexander Clark,alexander.clark@example.com,32,Norway,Editor
+Evelyn Lewis,evelyn.lewis@example.com,23,New Zealand,User
