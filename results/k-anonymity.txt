@@ -1,0 +1,3 @@
+unit_id, job_title, education: 61
+type, job_title, education: 6
+type, job_title, education (S3 zurchilgui murruud): 0
