@@ -66,6 +66,16 @@ pytest tests_ai/ -v 2>&1 | tee results/pytest-ai-before.txt
 | `a@sub.test.com` (AI skip хийж, False гэж таасан) | Хүлээж авна (True) | Дүрэм 4 зөвхөн test.com-ийг хориглосон, дэд домэйн дурдаагүй. Тестийн хүлээлтийг засна |
 | `a@.`, `a@.co`, `a@b.`, `a b@c.co` | Хүлээж авна (True) | Бодит хаяг биш ч 4 дүрмийг бүгдийг хангадаг. Спецификацид байхгүй дүрэм нэмэхгүй |
 
+### Засвар
+
+validators.py-ийн гурван зөрүү ба TEST.COM-ийг тусдаа commit-оор зассан (`Ajil 2b`, зөвхөн validators.py). Дараа нь AI-ийн skip хийсэн `test_email_test_com_variants`-ийг дээрх шийдвэрийн дагуу идэвхжүүлж, `a@sub.test.com`-ийн хүлээлтийг True болгосон. Бусад тестийг өөрчлөөгүй.
+
+```bash
+pytest tests_ai/ -v 2>&1 | tee results/pytest-ai-after.txt
+```
+
+[results/pytest-ai-after.txt](results/pytest-ai-after.txt): `55 passed`.
+
 ### Зөвхөн код өгсөн үед
 
 ```bash
@@ -73,3 +83,5 @@ pytest tests_ai_code_only/ -v 2>&1 | tee results/pytest-ai-code-only.txt
 ```
 
 [results/pytest-ai-code-only.txt](results/pytest-ai-code-only.txt): `68 passed`, унасан тест байхгүй. Docstring-гүй үед AI юу зөв болохыг зөвхөн кодоос мэдэх тул кодын одоогийн үр дүнг хүлээлт болгож, `"@"`, `"user@"`, `"@example.com"`, `"a@b@example.com"` бүгдийг `True` гэж шалгасан. Өөрөөр хэлбэл ижил гурван алдааг спецификацитай тест барьсан бол энэ тест "зөв" гэж хадгалсан. Тестийн тоо олон (68 ба 55), бүгд ногоон байх нь код зөв гэсэн үг биш.
+
+Энэ гаралт нь засвараас өмнөх validators.py дээрх үр дүн. Засварын дараа эдгээр тестийн зарим нь унана, учир нь алдаатай зан төлөвийг шалгасан байсан.

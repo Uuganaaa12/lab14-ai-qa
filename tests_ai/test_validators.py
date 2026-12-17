@@ -82,12 +82,14 @@ def test_email_literal_spec_reading(email):
     assert is_valid_email(email) is True
 
 
-# ТОДОРХОЙГҮЙ: том үсэг болон дэд домэйн test.com-ийн хоригт орох эсэхийг
-# спецификаци хэлээгүй. Шийдвэр гармагц skip-ийг авч, хүлээгдэх утгыг бичнэ.
-@pytest.mark.skip(reason="Спецификаци тодорхойгүй: test.com-ийн том үсэг, дэд домэйн")
-@pytest.mark.parametrize("email", ["a@TEST.COM", "a@sub.test.com"])
-def test_email_test_com_variants(email):
-    assert is_valid_email(email) is False
+# Spetsifikatsi todorhoigui baisan, AI skip hiisen. Shiidver (README, Ajil 2):
+# domain-d tom jijig useg yalgaagui, ded domain horigt orohgui.
+@pytest.mark.parametrize("email, expected", [
+    ("a@TEST.COM", False),
+    ("a@sub.test.com", True),
+])
+def test_email_test_com_variants(email, expected):
+    assert is_valid_email(email) is expected
 
 
 # ТОДОРХОЙГҮЙ: str биш оролтын талаар спецификаци юу ч хэлээгүй.
