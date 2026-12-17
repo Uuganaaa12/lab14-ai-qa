@@ -1,0 +1,6 @@
+
+Running 1 test using 1 worker
+
+  ✓  1 [chromium] › tests_pw/login.spec.ts:18:5 › self-healing локатор - demo-v2.html (464ms)
+
+  1 passed (1.4s)
